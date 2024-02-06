@@ -7,6 +7,7 @@
 
 1)How do you create a new branch in Git?<br>
 Answer:  To create a new branch in Git, you use the command git checkout -b <branch-name>. This command creates and switches to the new branch simultaneously.
+***
 
 2)What is a Git branch?<br>
 Answer: A Git branch is a separate line of development in a Git repository. It allows developers to work on features, bug fixes, or experiments without affecting the main codebase. Branches enable parallel development and can later be merged back into the main branch.
@@ -23,7 +24,7 @@ Answer: A consistent branch naming convention improves project organization and 
 6)How do you delete a Git branch locally?<br>
 Answer: To delete a Git branch locally, you use the command git branch -d <branch-name>. If the branch contains unmerged changes, you can force delete it using git branch -D <branch-name>.
 
-7) What is Git merge, and how does it work?<br>
+7)What is Git merge, and how does it work?<br>
 Answer: Git merge is a command that integrates changes from one branch into another. It creates a new commit that combines the changes from the source branch into the target branch. This process allows for the synchronization of different lines of development.
 
 8)What is the purpose of git merge in Git?<br>
