@@ -3,6 +3,7 @@
 # Second Day Learning Of Internship 
 
 ### Branch Naming Convention :
+***
 
 1)Feature Branches:<br>
 feature/<feature-name>: For new features or enhancements.<br>
