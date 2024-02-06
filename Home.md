@@ -5,7 +5,7 @@
 
 ### Create Possible Questions and answers With git branch, merge, pull Topics : 
 
-1)How do you create a new branch in Git?\n
+1)How do you create a new branch in Git?<br>
 Answer:  To create a new branch in Git, you use the command git checkout -b <branch-name>. This command creates and switches to the new branch simultaneously.
 
 2)What is a Git branch?
