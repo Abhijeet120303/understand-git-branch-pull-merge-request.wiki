@@ -2,26 +2,10 @@
 
 # Second Day Learning Of Internship 
 
-### Branch Naming Convention :
+
 ***
 
-1)Feature Branches:<br>
-feature/<feature-name>: For new features or enhancements.<br>
-Example: feature/user-authentication<br>
-***
-
-2)Bug Fix Branches:<br>
-bugfix/<issue-number>: For bug fixes.<br>
-Example: bugfix/123-fix-login-issue<br>
-***
-3)Date-based Branches:<br>
-yyyy-mm-dd/<branch-name>: Incorporating date for better tracking.<br>
-Example: 2024-02-06/feature-abc<br>
-***
-4)Environment-specific Branches:<br>
-staging, production, etc.: Branches representing different environments.<br>
-***
-### Create Possible Questions and answers With git branch, merge, pull Topics : 
+### Git Interview Questions: 
 
 ***
 
@@ -72,4 +56,16 @@ Answer: git pull is used to fetch changes from a remote repository and merge the
 10)What is the difference between a "pull request" and a "merge" in Git?<br>
 Answer: A "pull request" is a feature provided by platforms like GitHub or GitLab, where changes made in a branch are proposed for merging into another branch. The "merge" operation, on the other hand, is the actual integration of those proposed changes into the target branch.
 ***
+
+### Branch Naming Convention :
+***
+
+1)Feature Branches:<br>
+feature/<feature-name>: For new features or enhancements.<br>
+Example: feature/user-authentication<br>
+***
+
+2)Bug Fix Branches:<br>
+bugfix/<issue-number>: For bug fixes.<br>
+Example: bugfix/123-fix-login-issue<br>
 
