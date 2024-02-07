@@ -69,7 +69,8 @@ Example: feature/user-authentication<br>
 bugfix/<issue-number>: For bug fixes.<br>
 Example: bugfix/123-fix-login-issue<br>
 ***
-### Merge Conflict :-<br>
+### Merge Conflict :- <br>
+***
 A merge conflict in Git occurs when there are conflicting changes in different branches that Git is attempting to merge. This conflict arises when Git is unable to automatically reconcile the changes because they affect the same lines in a file or when Git cannot determine which changes to incorporate.<br>
 
 Here's a step-by-step breakdown of how a merge conflict typically happens:<br>
