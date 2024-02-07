@@ -68,4 +68,23 @@ Example: feature/user-authentication<br>
 **2)Bug Fix Branches:**<br>
 bugfix/<issue-number>: For bug fixes.<br>
 Example: bugfix/123-fix-login-issue<br>
+***
+### Merge Conflict :-<br>
+A merge conflict in Git occurs when there are conflicting changes in different branches that Git is attempting to merge. This conflict arises when Git is unable to automatically reconcile the changes because they affect the same lines in a file or when Git cannot determine which changes to incorporate.<br>
+
+Here's a step-by-step breakdown of how a merge conflict typically happens:<br>
+
+**1)Branching:** Developers work on separate branches to implement features or fix bugs.<br>
+
+**2)Changes in Different Branches:** Different developers (or the same developer in different branches) make changes to the same part of a file or files.<br>
+
+**3)Merging/Branch Integration:** When attempting to merge one branch into another (e.g., using git merge), Git compares the changes made in each branch.<br>
+
+**4)Conflict Detection:** If Git detects that changes in the branches overlap and cannot be automatically merged, it declares a merge conflict.<br>
+
+**5)Conflict Markers:** Git marks the conflicting sections in the affected files with special markers (such as <<<<<<<, =======, and >>>>>>>) to indicate the conflicting changes from the source and destination branches.<br>
+
+**6)Manual Resolution:** The developer needs to manually resolve the conflict by editing the file to choose which changes to keep or by combining the changes.<br>
+
+**7)Resolution Commit:** After resolving the conflict, the developer needs to commit the changes to complete the merge.<br>
 
